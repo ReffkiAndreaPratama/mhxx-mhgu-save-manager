@@ -615,16 +615,16 @@ function displayInfo(save) {
                 <td colspan=2 class="slot-time"><span class="slot-title">Play Time</span><span class="slot-text">${slot.time || "0:0:0"}</span></td>
             </tr></table>
 		  <div class="slot-actions">
-            <button onclick="importSlot(${index})">Import</button>
             ${slot.name ? `
             <button onclick="deleteSlot(${index})">Delete</button>
             <button onclick="exportSlot(${index})">Export</button>
+            <button onclick="importSlot(${index})">Import</button>
             <button onclick="dedummifySlot(${index})">Remove DUMMY</button>
             <select id="${index}_charms" class="dropdown" style="margin-right: -8px">
 				<option value=0>Athena</option>
 				<option value=1>mhxx.wiki-db</option>
 			</select>
-			<button onclick="exportCharms(${index})">Export Charms</button>` : ''}
+			<button onclick="exportCharms(${index})">Export Charms</button>` : `(No Data)<div class="import"><button onclick="importSlot(${index})">Import</button></div>`}
 		  </div>`;
         text += `<div class="overlay"></div></div>`;
     });	
