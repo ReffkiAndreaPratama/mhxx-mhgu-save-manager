@@ -2,10 +2,6 @@
   user-select: none;
   will-change: transform;
   cursor: move;
-  border: 2px solid #ff6b6b;
-  border-radius: 15px;
-  background: rgba(255, 107, 107, 0.05);
-  transition: all 0.25s ease;
 }
 
 .list__item.is-idle {
@@ -17,20 +13,19 @@
   cursor: move;
   z-index: 10;
   user-select: none;
-  border: 2px solid #ff6b6b;
-  background: rgba(255, 107, 107, 0.08);
 }
 
 .overlay{
 	position: absolute;
-	height: 160px;
-	width: 848px;
+	height: 147px;
+	width: 847px;
 	opacity: 0;
-	background: linear-gradient(135deg, #ff6b6b 0%, #ff8c8c 100%);
-	border: 3px solid #ff6b6b;
-	border-radius: 20px;
+	background-color: rgba(255, 107, 53, 0.18);
+	border: 3px solid #ff6b35;
+	border-radius: 0px;
+	box-shadow: 6px 6px 0 rgba(0,0,0,0.25);
 }
 
 .js-item:hover .overlay{
-	opacity: 0.3;
-}
+	opacity: 1;
+}
