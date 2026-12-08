@@ -8,18 +8,41 @@ html, body{
 }
 
 body{
-	font-family: 'Rodin';
-	background: #111111;
+	font-family: 'Rodin', 'Segoe UI', sans-serif;
+	background:
+		radial-gradient(circle at 10% 10%, rgba(0, 255, 200, 0.18), transparent 30%),
+		radial-gradient(circle at 90% 20%, rgba(255, 107, 53, 0.18), transparent 30%),
+		linear-gradient(135deg, #0b1020 0%, #141a2e 45%, #0f1726 100%);
 	min-height: 100vh;
 	margin: 0;
-	color: #f5f5f5;
+	color: #eef2ff;
 }
 
 .main{
 	display: flex;
 	justify-content: center;
 	padding-top: 20px;
-	padding-bottom: 60px;
+	padding-bottom: 70px;
+}
+
+center{
+	display: block;
+	padding-top: 18px;
+}
+
+.menu{
+	display: inline-flex;
+	gap: 10px;
+	align-items: center;
+	margin-bottom: 10px;
+}
+
+#DL{
+	display: inline-flex;
+	gap: 8px;
+	align-items: center;
+	margin-left: 10px;
+	vertical-align: middle;
 }
 
 .save-table{
@@ -37,61 +60,75 @@ body{
 .save-table table{
 	border-collapse: separate;
 	border-spacing: 6px 15px;
-	background-color: #f2eac1;
-	color: #040400;
-	border: 3px solid #111;
-	border-radius: 0px;
-	box-shadow: 6px 6px 0 #ff6b35;
-	padding: 4px 17px;
+	background: rgba(255, 255, 255, 0.10);
+	color: #eef2ff;
+	border: 2px solid rgba(255,255,255,0.35);
+	border-radius: 14px;
+	box-shadow: 8px 8px 0 rgba(0,0,0,0.35);
+	backdrop-filter: blur(10px);
+	-webkit-backdrop-filter: blur(10px);
+	padding: 8px 17px;
 }
 
 .slot-title{
-	color: #0b6b66;
+	color: #7df9e6;
 	float: left;
 	margin-left: 16px;
 	font-weight: bold;
+	letter-spacing: 0.5px;
 }
 
 .slot-text{
 	float: right;
 	margin-right: 16px;
+	color: #f8fafc;
 }
 
 .slot-name{
 	text-align: center;
-	color: #1a1a1a;
+	color: #111827;
 	width: 360px;
 	font-weight: bold;
-	background: #ffd166;
+	background: linear-gradient(135deg, #ffd166, #ffe29a);
 	border: 2px solid #111;
+	border-radius: 10px;
+	box-shadow: 4px 4px 0 rgba(0,0,0,0.35);
 }
 
 .slot-gender{
 	width: 212px;
 	height: 45px;
-	background: #fff7d6;
-	border: 2px solid #111;
+	background: rgba(255,255,255,0.12);
+	border: 2px solid rgba(255,255,255,0.25);
+	border-radius: 10px;
+	backdrop-filter: blur(6px);
 }
 
 .slot-hr{
 	width: 212px;
 	height: 45px;
-	background: #fff7d6;
-	border: 2px solid #111;
+	background: rgba(255,255,255,0.12);
+	border: 2px solid rgba(255,255,255,0.25);
+	border-radius: 10px;
+	backdrop-filter: blur(6px);
 }
 
 .slot-funds{
 	width: 360px;
 	height: 45px;
-	background: #fff7d6;
-	border: 2px solid #111;
+	background: rgba(255,255,255,0.12);
+	border: 2px solid rgba(255,255,255,0.25);
+	border-radius: 10px;
+	backdrop-filter: blur(6px);
 }
 
 .slot-time{
 	width: 430px;
 	height: 45px;
-	background: #fff7d6;
-	border: 2px solid #111;
+	background: rgba(255,255,255,0.12);
+	border: 2px solid rgba(255,255,255,0.25);
+	border-radius: 10px;
+	backdrop-filter: blur(6px);
 }
 
 .save-slot, .empty-slot{
@@ -106,12 +143,14 @@ body{
 	justify-content: center;
 	height: 147px;
 	min-width: 848px;
-	background-color: #2b2b2b;
-	color: #f5f5f5;
+	background: rgba(255,255,255,0.08);
+	color: #e5e7eb;
 	font-size: 32px;
-	border: 3px solid #111;
-	border-radius: 0px;
-	box-shadow: 6px 6px 0 #00a8e8;
+	border: 2px solid rgba(255,255,255,0.28);
+	border-radius: 14px;
+	box-shadow: 8px 8px 0 rgba(0,0,0,0.35);
+	backdrop-filter: blur(10px);
+	-webkit-backdrop-filter: blur(10px);
 }
 
 .slot-actions{
@@ -124,36 +163,42 @@ body{
 }
 
 .menu button, .save-slot button, .empty-slot button{
-    padding: 5px 12px;
+    padding: 6px 14px;
     font-size: 14px;
-    background-color: #00a8e8;
-    color: #111;
+    background: linear-gradient(135deg, #7df9e6, #5eead4);
+    color: #0f172a;
     border: 2px solid #111;
-    border-radius: 0px;
+    border-radius: 10px;
     cursor: pointer;
 	font-weight: bold;
 	height: 32px;
-	box-shadow: 3px 3px 0 #111;
+	box-shadow: 4px 4px 0 rgba(0,0,0,0.35);
+	transition: transform 0.12s ease, box-shadow 0.12s ease, filter 0.12s ease;
 }
 
 .dropdown{
     padding: 5px 10px;
     font-size: 14px;
-    background-color: #ffd166;
-    color: #111;
-    border: 2px solid #111;
-    border-radius: 0px;
+    background: rgba(255,255,255,0.18);
+    color: #f8fafc;
+    border: 2px solid rgba(255,255,255,0.35);
+    border-radius: 10px;
     cursor: pointer;
 	font-weight: bold;
 	margin-right: 5px;
 	height: 32px;
-	box-shadow: 3px 3px 0 #111;
+	box-shadow: 4px 4px 0 rgba(0,0,0,0.35);
+	backdrop-filter: blur(8px);
+}
+
+.dropdown option{
+	color: #111;
 }
 
 .save-slot button:hover, .empty-slot button:hover, .menu button:hover, .dropdown:hover{
-    background-color: #ff6b35;
-    color: #111;
+    filter: brightness(1.05);
     transform: translate(-1px, -1px);
+    box-shadow: 5px 5px 0 rgba(0,0,0,0.4);
 }
 
 .empty-slot .import{
@@ -169,13 +214,15 @@ body{
 	top: 50%;
 	left: 50%;
 	transform: translate(-50%, -50%);
-	padding: 20px;
-	background-color: #f7f3e3;
-	color: #111;
-	border: 3px solid #111;
-	box-shadow: 8px 8px 0 #00a8e8;
+	padding: 24px;
+	background: rgba(20, 26, 46, 0.72);
+	color: #eef2ff;
+	border: 2px solid rgba(255,255,255,0.35);
+	box-shadow: 10px 10px 0 rgba(0,0,0,0.4);
 	z-index: 9999;
-	border-radius: 0px;
+	border-radius: 16px;
+	backdrop-filter: blur(14px);
+	-webkit-backdrop-filter: blur(14px);
 }
 
 .popup-window-overlay{
@@ -184,23 +231,24 @@ body{
 	left: 0;
 	width: 100%;
 	height: 100%;
-	background-color: rgba(0, 0, 0, 0.6);
+	background-color: rgba(5, 8, 15, 0.55);
 	z-index: 9998;
 	display: none;
+	backdrop-filter: blur(4px);
 }
 
 .close-popup-button{
 	position: absolute;
-	top: 0px;
-	right: 10px;
+	top: 6px;
+	right: 14px;
 	cursor: pointer;
 	font-size: 24px;
-	color: #111;
+	color: #7df9e6;
 	font-weight: bold;
 }
 
 .close-popup-button:hover{
-	color: #ff6b35;
+	color: #ffd166;
 }
 
 .cat-window{
@@ -212,20 +260,20 @@ body{
 	gap: 10px;
 	flex-wrap: wrap;
 	font-size: 12px;
-	color: #111;
+	color: #eef2ff;
 }
 
 .cat-window button{
-    padding: 5px 10px;
+    padding: 6px 12px;
     font-size: 12px;
-    background-color: #00a8e8;
-    color: #111;
+    background: linear-gradient(135deg, #ffd166, #ffbe5c);
+    color: #111827;
     border: 2px solid #111;
-    border-radius: 0px;
+    border-radius: 10px;
     cursor: pointer;
 	font-weight: bold;
 	height: 28px;
-	box-shadow: 2px 2px 0 #111;
+	box-shadow: 3px 3px 0 rgba(0,0,0,0.35);
 }
 
 .footer{
@@ -236,15 +284,17 @@ body{
     bottom: 0;
 	left: 0;
 	width: 100%;
-	height: 32px;
+	height: 36px;
 	color: #f5f5f5;
-	background-color: #1a1a1a;
-	border-top: 3px solid #ff6b35;
+	background: rgba(15, 23, 42, 0.55);
+	border-top: 1px solid rgba(255,255,255,0.2);
     font-size: 12px;
+	backdrop-filter: blur(10px);
+	-webkit-backdrop-filter: blur(10px);
 }
 
 .footer a{
-	color: #ffd166;
+	color: #7df9e6;
 	text-decoration: none;
 	font-weight: bold;
 }

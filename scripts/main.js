@@ -736,7 +736,7 @@ window.addEventListener("load", () => {
 	var footer = document.getElementById("footer");
 	var now = new Date();
 	var year = now.getFullYear();
-	footer.innerHTML = `<a href="https://github.com/ReffkiAndreaPratama/mhxx-mhgu-save-manager" style="color: #ff6b6b;">&copy;2024-${year} MHXX MHGU Save Manager · ${VERSION}</a>`;
+	footer.innerHTML = `<span style="color:#f5f5f5;">&copy;2024-${year} Reffki Andrea Pratama · ${VERSION}</span>`;
 	;['dragenter', 'dragover', 'dragleave', 'drop'].forEach(eventName => {
 		document.addEventListener(eventName, (e) => {
 			e.preventDefault();

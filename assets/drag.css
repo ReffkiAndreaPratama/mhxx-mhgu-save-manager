@@ -20,10 +20,11 @@
 	height: 147px;
 	width: 847px;
 	opacity: 0;
-	background-color: rgba(255, 107, 53, 0.18);
-	border: 3px solid #ff6b35;
-	border-radius: 0px;
-	box-shadow: 6px 6px 0 rgba(0,0,0,0.25);
+	background: rgba(125, 249, 230, 0.10);
+	border: 2px solid rgba(125, 249, 230, 0.7);
+	border-radius: 14px;
+	box-shadow: 8px 8px 0 rgba(0,0,0,0.25);
+	backdrop-filter: blur(2px);
 }
 
 .js-item:hover .overlay{
