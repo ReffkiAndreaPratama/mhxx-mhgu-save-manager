@@ -736,7 +736,7 @@ window.addEventListener("load", () => {
 	var footer = document.getElementById("footer");
 	var now = new Date();
 	var year = now.getFullYear();
-	footer.innerHTML = `<a href="https://github.com/SilverJolteon/">&copy;2024-${year} SilverJolteon · ${VERSION}</a>`;
+	footer.innerHTML = `<a href="https://github.com/SilverJolteon/" style="color: #ff6b6b;">&copy;2024-${year} SilverJolteon · ${VERSION}</a>`;
 	;['dragenter', 'dragover', 'dragleave', 'drop'].forEach(eventName => {
 		document.addEventListener(eventName, (e) => {
 			e.preventDefault();

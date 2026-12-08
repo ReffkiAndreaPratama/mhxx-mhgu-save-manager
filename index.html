@@ -7,28 +7,22 @@
 <link rel="shortcut icon" href="assets/favicon.ico">
 <link rel="stylesheet" href="assets/style.css">
 <link rel="stylesheet" href="assets/drag.css">
-
 </head>
-<body>
-<script src="scripts/MHXX_3DS.js"></script>
-<script src="scripts/MHXX_SWITCH.js"></script>
-<script src="scripts/MHGU.js"></script>
-<script src="scripts/charms.js"></script>
-<script src="scripts/DLC_CATS.js"></script>
-<script src="scripts/DUMMY.js"></script>
-<script src="scripts/drag.js"></script>
+<body style="background: linear-gradient(135deg, #0d0d0d 0%, #1a1a1a 100%); min-height: 100vh; margin: 0; font-family: 'Rodin', sans-serif; color: #e0e0e0;">
 
 <center>
+<div class="neon-header">
 <span class="menu">
-<button onclick="newSave()" style="height: 32px;">New save</button>
-<button onclick="loadSave()" style="height: 32px;">Load save</button>
-<button onclick="openWindow()" style="height: 32px;">DLC Palicoes</button>
+<button onclick="newSave()" style="height: 40px; padding: 0 20px;">New save</button>
+<button onclick="loadSave()" style="height: 40px; padding: 0 20px;">Load save</button>
+<button onclick="openWindow()" style="height: 40px; padding: 0 20px;">DLC Palicoes</button>
 </span>
+</div>
 <span id = "DL"></span>
 <input type="file" id="loadSave" style="display:none;" onchange="readSave(event)">
 </center>
 
-<div class="main">
+<div class="main" style="margin-top: 80px;">
 <div id="saveTable" class="save-table list js-list"></div>
 
 
@@ -38,9 +32,7 @@
 </div>
 <div id="popup-window-overlay" class="popup-window-overlay" onClick="closeWindow()"></div>
 </div>
-<div id="footer" class="footer"></div>
+<div id="footer" class="footer" style="position: fixed; bottom: 0; width: 100%;"></div>
 <script src="scripts/main.js"></script>
 </body>
 </html>
-
-
