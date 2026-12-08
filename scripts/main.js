@@ -606,30 +606,26 @@ function displayInfo(save) {
     
     save.save_slots.forEach((slot, index) => {
         text += `<div id="slot-${index}" class="save-table ${slot.name ? 'save-slot' : 'empty-slot'} list__item is-idle js-item">`;
-        if (slot.name) {
-            text += `<table><tr>
-                <td class="slot-name">${slot.name}</td>
-                <td class="slot-gender"><span class="slot-title">Gender</span><span class="slot-text">${slot.gender}</span></td>
-                <td class="slot-hr"><span class="slot-title">HR</span><span class="slot-text">${slot.HR}</span></td>
+        text += `<table><tr>
+                <td class="slot-name">${slot.name || "(No Data)"}</td>
+                <td class="slot-gender"><span class="slot-title">Gender</span><span class="slot-text">${slot.gender || "-"}</span></td>
+                <td class="slot-hr"><span class="slot-title">HR</span><span class="slot-text">${slot.HR || "---"}</span></td>
             </tr><tr>
-                <td class="slot-funds"><span class="slot-title">Funds</span><span class="slot-text">${slot.funds}z</span></td>
-                <td colspan=2 class="slot-time"><span class="slot-title">Play Time</span><span class="slot-text">${slot.time}</span></td>
+                <td class="slot-funds"><span class="slot-title">Funds</span><span class="slot-text">${slot.funds || 0}z</span></td>
+                <td colspan=2 class="slot-time"><span class="slot-title">Play Time</span><span class="slot-text">${slot.time || "0:0:0"}</span></td>
             </tr></table>
 		  <div class="slot-actions">
+            <button onclick="importSlot(${index})">Import</button>
+            ${slot.name ? `
             <button onclick="deleteSlot(${index})">Delete</button>
             <button onclick="exportSlot(${index})">Export</button>
-            <button onclick="importSlot(${index})">Import</button>
-			
-			<button onclick="dedummifySlot(${index})" id="dedummify-${index}" style="margin-left: 210px; visibility: hidden">Remove DUMMY</button>
-			<select id="${index}_charms" class="dropdown" style="margin-right: -8px">
+            <button onclick="dedummifySlot(${index})">Remove DUMMY</button>
+            <select id="${index}_charms" class="dropdown" style="margin-right: -8px">
 				<option value=0>Athena</option>
 				<option value=1>mhxx.wiki-db</option>
 			</select>
-			<button onclick="exportCharms(${index})">Export Charms</button>
+			<button onclick="exportCharms(${index})">Export Charms</button>` : ''}
 		  </div>`;
-        } else {
-            text += `(No Data)<div class="import"><button onclick="importSlot(${index})">Import</button></div>`;
-        }
         text += `<div class="overlay"></div></div>`;
     });	
     
